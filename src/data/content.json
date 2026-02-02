@@ -1,51 +1,43 @@
 {
   "profile": {
-    "name": "Anshul Dev",
-    "tagline": "A Graphic Designer & Web Developer trying to understand the dark arts of Backend. Because who needs sleep, right?",
-    "email": "ianshulgora@gmail.com",
-    "cv_link": "https://example.com/cv.pdf",
-    "about_text": "Sup mate! I’m a Developer who enjoys solving complex problems, creating impactful and user-centered experiences across multiple platforms that are informed by research and data. \n\n I'm probably not the typical designer positioned behind an Illustrator artboard adjusting pixels, but I design. Immersed in stylesheets tweaking font sizes and contemplating layouts is where you'll find me. I'm committed to creating fluent user experiences while staying fashionable. \n\n When it comes to business, first impressions matter, and good website design is the key to capitalizing on them. An excellent site is not judged solely on its looks, but on its functionality and usability as well. My experience as a programmer allows me to come up with intelligent solutions to technical challenges, while at the same time designing sleek and visually appealing websites",
+    "name": "Anshit Arya",
+    "tagline": "An IIT Kanpur-bred SDE 2 scaling high-throughput event pipelines and shaving seconds off latency, because true peace is found in a 99.9% reliable Kafka stream  and a coffee-fueled deployment.",
+    "email": "anshitarya01@gmail.com",
+    "cv_link": "https://drive.google.com/file/d/12Q2e7Bn1OvrcQnGkHoT3VK_l8Q5Hw6h_/view?usp=drivesdk",
+    "about_text": "I’m a Backend Engineer who believes that behind every fluid user experience is a rock-solid, high-throughput engine. My focus is on building and scaling event-driven platforms that don't just work—they perform at the highest level under pressure. \n\n I’m not just here to write code; I’m here to solve the expensive problems. Whether it's architecting Kafka-based pipelines to ensure 99.9% reliability during high-traffic surges or migrating logic to the Edge to slash latency for millions of global users, I thrive where performance meets scale. My experience at Flipkart and Walmart has taught me that the best systems are those that are invisible to the user but indispensable to the business—reducing overburn by 35% and automating away 90% of manual overhead. \n\n I bridge the gap between complex technical strategy and elegant functionality. From optimizing redirect logic for 1M+ records to fine-tuning short-circuit stop logic from 2s to <200ms, I am committed to creating intelligent, resilient systems that look as good on a metrics dashboard as they feel to the end user.",
     "socials": {
-      "instagram": "https://instagram.com/ianshulgora",
-      "twitter": "https://twitter.com/ianshulgora",
-      "linkedin": "https://in.linkedin.com/in/anshul-gora"
+      "instagram": "https://instagram.com/anshitarya",
+      "linkedin": "https://in.linkedin.com/in/anshitarya"
     }
-  },
+},
   "projects": [
     {
-      "title": "The DailyDose",
-      "content": "The DailyDose is a news website that provides the latest news and updates from around the world. It is a one-stop destination for all your news needs.",
-      "url": "https://thedailydose.netlify.app/",
-      "tech": "#react #newsapi #bootstrap",
-      "img": "project-news.png"
+      "title": "Review Management Platform",
+      "content": "The ReviewHub is a centralized feedback platform that enables users to post real-time reviews while leveraging integrated AI to generate instant, context-aware responses for seamless reputation management.",
+      "url": "https://review-management-project-front.vercel.app/",
+      "tech": "#react #python #bootstrap #ai",
+      "img": "review.png"
     },
     {
-      "title": "Fitness Junction",
-      "content": "Fitness Junction is Comprehensive library of exercises catering to all fitness enthusiasts. It can be used by anyone who wants to get fit and healthy.",
-      "url": "https://fitnessjunction.netlify.app/",
+      "title": "Weather Website",
+      "content": "This is a real-time weather intelligence platform that delivers hyper-local forecasts and severe weather alerts by aggregating global meteorological data into a sleek, user-centric interface.",
+      "url": "https://github.com/anshitarya/weather-website",
       "tech": "#react #nodejs #firebase",
-      "img": "project-fj.png"
+      "img": "weather.png"
     },
     {
-      "title": "Trippy Travels",
-      "content": "Trippy Travels is a travel website that provides the best travel destinations and travel packages. Most of the travel packages are customizable and can be tailored to the needs of the customer.",
-      "url": "https://trippytravels.netlify.app/",
+      "title": "Book Store",
+      "content": "An elegantly designed e-commerce hub that streamlines the path from discovery to checkout through robust backend APIs and intuitive front-end design.",
+      "url": "https://github.com/anshitarya/book-store",
       "tech": "#react #UI/UX",
-      "img": "project-trippy.png"
-    },
-    {
-      "title": "Movies Hub",
-      "content": "Movies Hub is a movie info website that provides the latest movies and TV shows related information. It is a one-stop destination for all your movie needs.",
-      "url": "https://movieshubtime.netlify.app/",
-      "tech": "#react #moviesapi #contextapi",
-      "img": "project-movies.png"
+      "img": "book.png"
     }
   ],
   "testimonials": [
     {
       "name": "Aryan Consultant",
       "company": "Web Developer",
-      "review": "Got Portfolio designed by Anshul, Results are Outstanding. Professional and always delivers on time.",
+      "review": "Got Portfolio designed by Anshit, Results are Outstanding. Professional and always delivers on time.",
       "avatar": "avatar-1.jpg"
     },
     {
@@ -57,31 +49,31 @@
     {
       "name": "Arihant Super",
       "company": "Data Analyst",
-      "review": "Anshul is a great communicator and an even better designer. Highly recommended!",
+      "review": "Anshit is a great communicator and an even better designer. Highly recommended!",
       "avatar": "avatar-3.jpg"
     }
   ],
   "experience": [
     {
-      "title": "Web Developer",
-      "company": "Freelance",
-      "duration": "2020 - Present",
-      "description": "Developed responsive websites and web applications using React, Node.js, and modern web technologies. Collaborated with clients to deliver user-centered designs and functional solutions.",
-      "tags": ["React", "JavaScript", "Bootstrap", "Nodejs", "Firebase"]
+      "title": "Software Development Engineer 2",
+      "company": "Flipkart",
+      "duration": "Aug 2025 - Present",
+      "description": "Architected high-reliability Kafka event pipelines and asynchronous short-circuit logic to enforce real-time budget limits, slashing ad overburn by 35% and reducing stop latency from 2s to under 200ms.",
+      "tags": ["Java", "Kafka", "Redis", "Spark", "Kubernetes"]
     },
     {
-      "title": "Graphic Designer",
-      "company": "Self-Employed",
-      "duration": "2018 - Present",
-      "description": "Created visual content for various projects including logos, branding, and UI/UX designs. Utilized tools like Adobe Illustrator and Photoshop to produce high-quality graphics.",
-      "tags": ["Illustrator", "Photoshop", "UI/UX", "Branding"]
+      "title": "Software Development Engineer",
+      "company": "Walmart Global Tech",
+      "duration": "Jul 2023 - Aug 2025",
+      "description": "Engineered a scalable redirect management system using Akamai EdgeWorkers and HarperDB to migrate logic to the Edge, reducing global latency and eliminating 100% of redirect loops for millions of users.",
+      "tags": ["Golang", "CDN", "Akamai", "Cloudflare"]
     },
     {
-      "title": "Backend Developer Intern",
-      "company": "Tech Startup",
-      "duration": "2019 - 2020",
-      "description": "Assisted in building server-side logic and database management. Gained experience in backend technologies and contributed to project development.",
-      "tags": ["Python", "Database", "SQL", "APIs"]
+      "title": "Frontend Developer Intern",
+      "company": "Walmart Global Tech",
+      "duration": "May 2022 - Jul 2022",
+      "description": "Accelerated the API lifecycle management process by automating 90% of test cases through the Cypress framework and optimizing front-end tooling to improve cross-team development efficiency.",
+      "tags": ["Javascript", "Database", "SQL", "Cypress"]
     }
   ],
   "services": [

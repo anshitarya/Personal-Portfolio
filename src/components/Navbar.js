@@ -26,7 +26,7 @@ export default function Navbar() {
       >
         Projects
       </Link>
-      <Link
+      {/* <Link
         className="navbar-link"
         activeClass="active"
         to="testimonials"
@@ -36,8 +36,8 @@ export default function Navbar() {
         duration={500}
       >
         Testimonials
-      </Link>
-      <Link
+      </Link> */}
+      {/* <Link
         className="navbar-link"
         activeClass="active"
         to="services"
@@ -47,7 +47,7 @@ export default function Navbar() {
         duration={500}
       >
         Services
-      </Link>
+      </Link> */}
       <Link
         className="navbar-link"
         activeClass="active"

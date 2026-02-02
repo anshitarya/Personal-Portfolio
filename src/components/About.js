@@ -1,5 +1,5 @@
 import React from "react";
-import anshul from "../assets/About Section Image.png";
+import anshit from "../assets/About Section Image.png";
 
 import data from "../data/content.json";
 
@@ -15,7 +15,7 @@ export default function About() {
       <div className="row">
         <div className="col-md aboutdivcol text-center">
           <img
-            src={anshul}
+            src={anshit}
             alt="about-mishra-img"
             className="img-fluid about-img"
           />

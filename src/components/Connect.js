@@ -61,12 +61,12 @@ export default function Connect() {
             <i class="fa-solid fa-wand-magic-sparkles"></i> Made with{" "}
             <i class="fa-solid fa-heart iconred"></i> by
             <a
-              href="https://anshulwork.netlify.app/"
-              className="Anshul-link"
+              // href="https://anshitarya.github.io/"
+              className="Anshit-link"
               target="blank"
             >
               {" "}
-              Anshul Gora
+              Anshit Arya
             </a>
             {/* </span> */}
           </h6>

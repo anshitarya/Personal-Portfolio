@@ -408,13 +408,13 @@ body {
   color: var(--icon-color);
 }
 
-.Anshul-link {
+.Anshit-link {
   text-decoration: none;
   color: var(--text-color);
   font-weight: 600;
 }
 
-.Anshul-link:hover {
+.Anshit-link:hover {
   text-shadow: 0 0 3px var(--text-color), 0 0 6px var(--text-color);
 }
 

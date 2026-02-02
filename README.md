@@ -10,7 +10,7 @@ A sleek, dark-themed, high-performance portfolio template built with **React**. 
 - **Fast Performance**: Optimized for speed
 - **React Powered**: Built with React for dynamic content
 
-**Live Demo:** [anshuldev.vercel.app](https://anshuldev.vercel.app)
+
 
 ---
 
@@ -66,16 +66,12 @@ Add your work details here.
 - **Description**: Keep project details to a 29-word maximum for the best layout.
 - **Tech**: List technologies used (e.g., `#react #nodejs`).
 
-#### Testimonials
-
-- **Review**: Aim for 8 to 10 words per testimonial.
-- **Company/Domain**: The affiliation of the person providing the review.
 
 ### 3. Assets (Images)
 
 Images are stored in `src/assets/`. You can either:
 
-- Replace the files in the folder using the exact same filenames (e.g., replace `anshul.jpg` with your own photo named `anshul.jpg`).
+- Replace the files in the folder using the exact same filenames (e.g., replace `anshit.jpg` with your own photo named `anshit.jpg`).
 - Update the filenames in `content.json` to match your new uploaded files.
 
 ---
@@ -110,4 +106,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Made with ❤️ by [Anshul Gora](https://anshulwork.netlify.app/)
+Made with ❤️ by [Anshit Arya]
