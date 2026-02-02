@@ -61,7 +61,7 @@ export default function Connect() {
             <i class="fa-solid fa-wand-magic-sparkles"></i> Made with{" "}
             <i class="fa-solid fa-heart iconred"></i> by
             <a
-              // href="https://anshitarya.github.io/"
+              href="#"
               className="Anshit-link"
               target="blank"
             >

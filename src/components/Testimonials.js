@@ -1,6 +1,4 @@
 import React from "react";
-import ReviewCard from "./ReviewCard";
-import data from "../data/content.json";
 
 export default function Testimonials() {
   return (

@@ -1,5 +1,4 @@
 import React from "react";
-import data from "../data/content.json";
 
 export default function Skills() {
   return (
