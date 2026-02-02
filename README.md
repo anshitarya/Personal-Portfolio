@@ -43,7 +43,7 @@ src/
 ├── assets/          # Profile photos, project screenshots, and avatars
 ├── components/      # Reusable React components (Navbar, ProjectCard, etc.)
 ├── data/
-│   └── content.json # THE ONLY FILE YOU NEED TO EDIT FOR CONTENT
+│   └── content.json
 ├── App.js           # Main application logic
 └── index.js         # Entry point
 ```
