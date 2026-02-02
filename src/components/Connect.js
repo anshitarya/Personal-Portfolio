@@ -60,14 +60,10 @@ export default function Connect() {
             {/* <span className="promo-box"> */}
             <i class="fa-solid fa-wand-magic-sparkles"></i> Made with{" "}
             <i class="fa-solid fa-heart iconred"></i> by
-            <a
-              href="#"
-              className="Anshit-link"
-              target="blank"
-            >
+            <span className="Anshit-link">
               {" "}
               Anshit Arya
-            </a>
+            </span>
             {/* </span> */}
           </h6>
         </div>
